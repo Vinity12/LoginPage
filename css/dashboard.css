@@ -1,0 +1,13 @@
+.navbar-glass-dark {
+    background: #0f172a94;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid #ffffff2e;
+    box-shadow: 0 24px 50px #00000059;
+}
+
+.bg-glass-dark {
+    background: #0f172a94;
+    backdrop-filter: blur(20px);
+    border: 1px solid #ffffff2e;
+    box-shadow: 0 24px 50px #00000059;
+}

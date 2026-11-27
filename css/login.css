@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'Coolvetica';
+    src: url('../assets/fonts/Coolvetica-Rg.otf');
+}
+
+.h1 {
+    font-family: Coolvetica !important;
+    font-size: 4rem;
+}
+
+.h2 {
+    font-family: Coolvetica !important;
+    font-size: 3.4rem;
+}
+
+label {
+    margin-left: 10px;
+}
+
+.panel {
+    width: 100%;
+    max-width: 500px;
+}
+
+.bg-glass-dark {
+    background: #0f172a94;
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid #ffffff2e;
+    box-shadow: 0 24px 50px #00000059;
+}
+
+.glass-input-dark {
+    background-color: #161f3562;
+    border: 1px solid #ffffff29;
+    color: #f8fafc;
+    border-radius: 10px;
+    padding: 0.6rem 0.85rem;
+}
+
+.glass-input-dark:focus {
+    background-color: #0f172a98;
+    border-color: #ffffff73;
+    box-shadow: 0 0 0 0.2rem #ffffff1f;
+    color: #ffffff;
+}
+
+.glass-select-dark {
+    appearance: none;
+    padding-right: 2.25rem;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3e%3cpath d='m4 6 4 4 4-4'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.85rem center;
+    background-size: 1rem 1rem;
+}
+
+.glass-select-dark option {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+.btn-glass {
+    background-color: #ffffff33;
+    border: 1px solid #ffffff7c;
+    color: #ffffff;
+    padding: 0.6rem 0.85rem;
+}
+
+.btn-glass:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #000000;
+}
